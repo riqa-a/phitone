@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#262834"/>
+      <stop offset="100%" stop-color="#121318"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="20%" stop-color="#F7C948"/>
+      <stop offset="40%" stop-color="#58D68D"/>
+      <stop offset="60%" stop-color="#48C9B0"/>
+      <stop offset="80%" stop-color="#5DADE2"/>
+      <stop offset="100%" stop-color="#C39BD3"/>
+    </linearGradient>
+    <radialGradient id="softCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F8F5EE" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.15"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="6" y="6" width="500" height="500" rx="102" fill="none" stroke="#E8C55A" stroke-opacity="0.22" stroke-width="4"/>
+
+  <g transform="translate(256,256)">
+    <circle r="184" fill="url(#ring)"/>
+    <circle r="184" fill="url(#softCenter)"/>
+    <circle r="184" fill="none" stroke="#E8C55A" stroke-opacity="0.6" stroke-width="5"/>
+    <circle r="114" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 8"/>
+
+    <!-- Golden spiral path -->
+    <path d="M 0,-26
+             C 24,-26 42,-8 42,16
+             C 42,52 10,80 -28,76
+             C -82,70 -118,16 -108,-42
+             C -94,-118 -14,-166 66,-148
+             C 122,-135 162,-92 174,-34"
+          fill="none" stroke="#0B0C10" stroke-opacity="0.45" stroke-width="18" stroke-linecap="round"/>
+    <path d="M 0,-26
+             C 24,-26 42,-8 42,16
+             C 42,52 10,80 -28,76
+             C -82,70 -118,16 -108,-42
+             C -94,-118 -14,-166 66,-148
+             C 122,-135 162,-92 174,-34"
+          fill="none" stroke="#FFF6D6" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Sample nodes -->
+    <circle cx="0" cy="-26" r="16" fill="#F4EDE1" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="42" cy="18" r="17" fill="#F5C451" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="-30" cy="76" r="18" fill="#52B788" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="-108" cy="-42" r="19" fill="#4A90D9" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="66" cy="-148" r="22" fill="#E05A6D" stroke="#FFFFFF" stroke-width="6"/>
+  </g>
+</svg>
