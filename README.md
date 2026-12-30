@@ -36,19 +36,19 @@ Explore PhiTone across desktop and mobile devices.
 
 ### Windows — Main Interface
 
-![PhiTone Main Interface](assets/screenshots/main-interface.webp)
+![PhiTone Main Interface](assets/screenshots/main-interface.png)
 
 ### Android — Mobile Experience
 
-![PhiTone Android Version](assets/screenshots/android-version.webp)
+![PhiTone Android Version](assets/screenshots/android-version.png)
 
 ### Color Palettes
 
-![PhiTone Color Palettes](assets/screenshots/color-palettes.webp)
+![PhiTone Color Palettes](assets/screenshots/color-palettes.png)
 
 ### Live Previews
 
-![PhiTone Live Previews](assets/screenshots/live-previews.webp)
+![PhiTone Live Previews](assets/screenshots/live-previews.png)
 
 ---
 
