@@ -35,7 +35,7 @@
 
 ### Windows — Главный интерфейс
 
-![Главный интерфейс PhiTone](assets/screenshots/main-interface.webp)
+![Главный интерфейс PhiTone](assets/screenshots/main-interface.png)
 
 ### Android — Мобильная версия
 
