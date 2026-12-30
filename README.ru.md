@@ -29,6 +29,17 @@
 
 ---
 
+## Скачать PhiTone v2.4.0
+
+| Платформа | Скачать |
+| --- | --- |
+| Windows 10 / 11 (x64) | [Скачать для Windows (ZIP)](https://github.com/riqa-a/phitone/releases/download/v2.4.0/PhiTone-Windows10-11-x64-v2.4.0.zip) |
+| Android 7.0+ | [Скачать для Android (APK)](https://github.com/riqa-a/phitone/releases/download/v2.4.0/PhiTone-Android-v2.4.0.apk) |
+
+[Описание релиза](https://github.com/riqa-a/phitone/releases/tag/v2.4.0) · [Контрольные суммы SHA-256](https://github.com/riqa-a/phitone/releases/download/v2.4.0/SHA256SUMS.txt) · [Все проекты RIQAA.XYZ](https://github.com/riqa-a/riqaa-releases)
+
+---
+
 ## Скриншоты
 
 Посмотрите, как выглядит PhiTone на компьютерах и мобильных устройствах.
@@ -101,7 +112,7 @@
 - **Установка .NET НЕ требуется** — все необходимые компоненты уже внутри архива.
 - [Microsoft Edge WebView2 Runtime](https://go.microsoft.com/fwlink/p/?LinkId=2124703) *(уже встроен в Windows 11; на старых Windows 10 может потребоваться разовая установка — если его нет, PhiTone · φ сам предложит открыть официальную страницу Microsoft)*
 
-> **Про SmartScreen:** так как `.exe` не подписан платным коммерческим сертификатом, при первом запуске Windows Defender SmartScreen может показать предупреждение. Нажмите **«Подробнее → Выполнить в любом случае»**, если скачали файл с официальной страницы Releases этого репозитория.
+> **Про SmartScreen:** так как `.exe` не подписан платным коммерческим сертификатом, при первом запуске Windows Defender SmartScreen может показать предупреждение. Перед запуском сверьте SHA-256 архива и проверьте распакованные файлы антивирусом.
 
 ### Android (7.0+) — подписанный release APK
 
