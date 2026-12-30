@@ -8,8 +8,8 @@ Developed by **[riqaa.xyz](https://riqaa.xyz)** — **Windows 10 / 11 (x64, self
 
 | Platform / Платформа | File / Файл | Requirements / Требования |
 | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | `PhiTone-Windows10-11-x64-v2.4.0.zip` | Windows 10/11 (64-bit). **No .NET runtime needed.** [WebView2 Runtime](https://go.microsoft.com/fwlink/p/?LinkId=2124703) (preinstalled on Windows 11) |
-| **Android** | `PhiTone-Android-v2.4.0.apk` | Android 7.0+ (API 24+), signed release APK |
+| **Windows 10 / 11 (x64)** | [Download ZIP](https://github.com/riqa-a/phitone/releases/download/v2.4.0/PhiTone-Windows10-11-x64-v2.4.0.zip) | Windows 10/11 (64-bit). **No .NET runtime needed.** [WebView2 Runtime](https://go.microsoft.com/fwlink/p/?LinkId=2124703) (preinstalled on Windows 11) |
+| **Android** | [Download APK](https://github.com/riqa-a/phitone/releases/download/v2.4.0/PhiTone-Android-v2.4.0.apk) | Android 7.0+ (API 24+), signed release APK |
 
 ---
 
@@ -27,7 +27,7 @@ Developed by **[riqaa.xyz](https://riqaa.xyz)** — **Windows 10 / 11 (x64, self
 - **11 languages** with automatic OS locale detection: English, Русский, Deutsch, Français, Español, Português, Türkçe, 中文, 日本語, 한국어, العربية (`RTL`).
 
 ### Installation
-- **Windows 10 / 11:** Extract the entire `.zip` folder and run `PhiTone.exe`. If Windows SmartScreen appears on first launch of an unsigned executable, click **More info → Run anyway**. On older Windows 10 systems without WebView2 Runtime, PhiTone · φ will offer to open Microsoft's official download page.
+- **Windows 10 / 11:** Extract the entire `.zip` folder and run `PhiTone.exe`. The Windows executable is unsigned, so SmartScreen may warn you on first launch. Verify the ZIP checksum and scan the extracted files before deciding whether to run the app. On older Windows 10 systems without WebView2 Runtime, PhiTone · φ will offer to open Microsoft's official download page.
 - **Android:** Download `PhiTone-Android-v2.4.0.apk`, open it on your phone, and allow installation from your browser or file manager if prompted.
 
 ### License
@@ -49,7 +49,7 @@ Freeware — free for **both personal and commercial use**. All palettes and exp
 - **11 языков** с автоопределением по языку системы: Русский, English, Deutsch, Français, Español, Português, Türkçe, 中文, 日本語, 한국어, العربية (`RTL`).
 
 ### Установка
-- **Windows 10 / 11:** Распакуйте **всю** папку из `.zip` и запустите `PhiTone.exe`. При первом запуске неподписанного `.exe` может появиться окно **SmartScreen** — нажмите *«Подробнее → Выполнить в любом случае»*. Если на старой Windows 10 отсутствует WebView2 Runtime, PhiTone · φ предложит открыть официальную страницу Microsoft.
+- **Windows 10 / 11:** Распакуйте **всю** папку из `.zip` и запустите `PhiTone.exe`. Исполняемый файл Windows не подписан, поэтому при первом запуске возможно предупреждение SmartScreen. Перед запуском сверьте SHA-256 архива и проверьте распакованные файлы антивирусом. Если на старой Windows 10 отсутствует WebView2 Runtime, PhiTone · φ предложит открыть официальную страницу Microsoft.
 - **Android:** Скачайте `PhiTone-Android-v2.4.0.apk`, откройте файл на телефоне и при запросе разрешите установку из браузера или файлового менеджера.
 
 ### Лицензия
@@ -58,6 +58,8 @@ Freeware — бесплатно для **личных и коммерчески�
 ---
 
 ## SHA-256 Checksums / Контрольные суммы
+
+[SHA256SUMS.txt](https://github.com/riqa-a/phitone/releases/download/v2.4.0/SHA256SUMS.txt)
 
 ```text
 5440c90db047f8599edbbc98d7247f517c5fa3afeb748cc6e856f218339cd136  PhiTone-Windows10-11-x64-v2.4.0.zip
