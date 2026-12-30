@@ -30,6 +30,17 @@
 ---
 
 
+## Download PhiTone v2.4.0
+
+| Platform | Download |
+| --- | --- |
+| Windows 10 / 11 (x64) | [Download for Windows (ZIP)](https://github.com/riqa-a/phitone/releases/download/v2.4.0/PhiTone-Windows10-11-x64-v2.4.0.zip) |
+| Android 7.0+ | [Download for Android (APK)](https://github.com/riqa-a/phitone/releases/download/v2.4.0/PhiTone-Android-v2.4.0.apk) |
+
+[Release notes](https://github.com/riqa-a/phitone/releases/tag/v2.4.0) · [SHA-256 checksums](https://github.com/riqa-a/phitone/releases/download/v2.4.0/SHA256SUMS.txt) · [All RIQAA.XYZ projects](https://github.com/riqa-a/riqaa-releases)
+
+---
+
 ## Screenshots
 
 Explore PhiTone across desktop and mobile devices.
@@ -103,7 +114,7 @@ Official binary releases are published on the [Releases page](https://github.com
 - **No .NET runtime installation required** (self-contained build).
 - [Microsoft Edge WebView2 Runtime](https://go.microsoft.com/fwlink/p/?LinkId=2124703) *(preinstalled on Windows 11; may need a quick one-time install on older Windows 10 PCs — PhiTone · φ will offer to open the official download page if missing)*
 
-> **Note about SmartScreen:** Because the executable is not signed with a commercial code-signing certificate, Windows Defender SmartScreen may display a prompt on first launch. Click **More info → Run anyway** if you downloaded the file from this official Releases page.
+> **Note about SmartScreen:** Because the executable is not signed with a commercial code-signing certificate, Windows Defender SmartScreen may display a prompt on first launch. Verify the ZIP checksum and scan the extracted files with your antivirus before deciding whether to run the app.
 
 ### Android (7.0+) — Signed Release APK
 
