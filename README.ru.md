@@ -39,15 +39,15 @@
 
 ### Android — Мобильная версия
 
-![PhiTone для Android](assets/screenshots/android-version.webp)
+![PhiTone для Android](assets/screenshots/android-version.png)
 
 ### Цветовые палитры
 
-![Цветовые палитры PhiTone](assets/screenshots/color-palettes.webp)
+![Цветовые палитры PhiTone](assets/screenshots/color-palettes.png)
 
 ### Предпросмотр в реальных сценариях
 
-![Предпросмотр PhiTone](assets/screenshots/live-previews.webp)
+![Предпросмотр PhiTone](assets/screenshots/live-previews.png)
 
 ---
 
