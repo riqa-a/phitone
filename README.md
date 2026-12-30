@@ -29,6 +29,30 @@
 
 ---
 
+
+## Screenshots
+
+Explore PhiTone across desktop and mobile devices.
+
+### Windows — Main Interface
+
+![PhiTone Main Interface](assets/screenshots/main-interface.webp)
+
+### Android — Mobile Experience
+
+![PhiTone Android Version](assets/screenshots/android-version.webp)
+
+### Color Palettes
+
+![PhiTone Color Palettes](assets/screenshots/color-palettes.webp)
+
+### Live Previews
+
+![PhiTone Live Previews](assets/screenshots/live-previews.webp)
+
+---
+
+
 ## Why PhiTone · φ?
 
 Most color palette generators pick swatches at a fixed radius or throw random colors at you until one feels lucky. **PhiTone · φ** traces a logarithmic **Golden Spiral** across the color wheel so every spin naturally pairs **hue shifting** with a balanced progression from calm, low-chroma surfaces to rich accents.
